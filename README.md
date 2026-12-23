@@ -1,4 +1,4 @@
-# Project A — Backend
+# VOID Backend — Plataforma SaaS Multi-Tenant
 
 Backend de uma plataforma multitenant para lojas gerenciarem produtos, promoções e landing pages. A aplicação também oferece autenticação, redirecionamento para WhatsApp, analytics, auditoria e registro manual de vendas com controle de estoque.
 
